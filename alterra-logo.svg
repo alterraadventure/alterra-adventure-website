@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 220" role="img" aria-labelledby="title desc">
+  <title id="title">ALTERRA ADVENTURE</title>
+  <desc id="desc">Minimal mountain and trail emblem with ALTERRA ADVENTURE wordmark.</desc>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 102 176 18 245 78 293 36 405 128" stroke="#234936" stroke-width="13"/>
+    <path d="m144 77 32-27 36 31 31 27 50-48 61 65" stroke="#234936" stroke-width="8"/>
+    <path d="M220 105c28-4 40-18 47-33 6-13 18-20 37-25" stroke="#D6A34C" stroke-width="10"/>
+    <path d="M220 105c24 3 45 1 63-8" stroke="#D6A34C" stroke-width="5"/>
+  </g>
+  <text x="310" y="163" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" letter-spacing="5" fill="#183528">ALTERRA</text>
+  <path d="M112 181h110m176 0h110" stroke="#D6A34C" stroke-width="2"/>
+  <text x="310" y="189" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="8" fill="#B78332">ADVENTURE</text>
+  <text x="310" y="213" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="600" letter-spacing="4" fill="#536B58">BEYOND THE ORDINARY</text>
+</svg>
